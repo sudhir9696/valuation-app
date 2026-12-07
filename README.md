@@ -1,3 +1,7 @@
+﻿> [!NOTE]
+> **Archived Repository:** This project has been consolidated into **[sudhir9696/Commercial-Calculator](https://github.com/sudhir9696/Commercial-Calculator)** (**Swathi OS**). All active development continues there.
+
+---
 # valuation-app
 
 A single-page Streamlit dashboard that pulls comparable sales for a residential
@@ -50,3 +54,4 @@ run it in a container.
 - All inputs are blank by default; no property is pre-populated.
 - Comp results are cached for one hour per (radius, address, city) tuple.
 - The RentCast request carries a 30-second timeout.
+
